@@ -1,3 +1,21 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+
+# Build artifacts
+*.rar
+build.rar
+
+# Godot editor temp files
+*.tmp
+scenes/**/*.tmp
+
+# Project icon (generated)
+icon.svg
+icon.svg.import
+
+# Unused assets
+assets/GB0hM3.png
+assets/GB0hM3.png.import
+assets/player_sheet.png
+assets/player_sheet.png.import
