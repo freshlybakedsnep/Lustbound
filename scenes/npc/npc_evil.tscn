@@ -231,6 +231,8 @@ motion_mode = 1
 script = ExtResource("1_xgpob")
 metadata/_edit_group_ = true
 
+[node name="ScreamPlayer" type="AudioStreamPlayer" parent="." unique_id=999888777]
+
 [node name="StateMachine" type="Node" parent="." unique_id=520582749]
 script = ExtResource("2_8oitj")
 

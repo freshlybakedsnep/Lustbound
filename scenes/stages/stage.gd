@@ -41,7 +41,7 @@ func pick_access_point() -> Vector2:
 func spawn_npc() -> void:
 	var x = randi_range(0, player.level-1)
 	var n = npc_scenes.get(x).instantiate()
-	n.tree_exited.connect(func(): current_npc_count -= 1; spawn_timer.start())
+	n.tree_exited.connect(func(): current_npc_count -= 1; if spawn_timer.is_inside_tree(): spawn_timer.start())
 	n.global_position = pick_access_point()
 	add_child(n)
 	current_npc_count += 1
