@@ -15,9 +15,16 @@ A 2D Godot prototype that takes Feeding Frenzy and adds a charm-and-hunt twist. 
 | Charm aura (lowers nearby NPC guard) | Hold `Space` |
 | Start / stop feeding on a nearby NPC | Press `F` |
 
-> Movement is disabled while feeding or when mouse is within player's proximity.
+> You can’t move while feeding, or while the cursor is very close to the player
 
-## 📸 Screenshots
+## 📸 Gameplay
+
+<img src=".media/track.gif" width="400" alt="Track" />
+<img src=".media/aura.gif" width="400" alt="Aura" />
+<img src=".media/flee.gif" width="400" alt="Flee" />
+<img src=".media/feed.gif" width="400" alt="Feed" />
+<img src=".media/demon.gif" width="400" alt="Demon" />
+<img src=".media/death.gif" width="400" alt="Dead" />
 
 ## 🎯 Features
 - NPC states for wandering, following, fleeing, struggling and leaving.
@@ -39,12 +46,15 @@ A 2D Godot prototype that takes Feeding Frenzy and adds a charm-and-hunt twist. 
 assets/        Sprites, audio and map art
 scenes/        Player, NPC, popup, UI and stage scenes with their scripts
 scripts/       Camera and state machine base classes
+.media/        README GIFs
 ```
 
 ## 🐞 Known Issues
 - The starving mechanic is unfinished and does not trigger during normal play.
-- Lustful mode may not expire after its intended duration.
+- Lustful mode is inaccurate: may last indefinitely or not trigger at all.
 - Game over is based on lives running out, not lifeforce reaching zero.
+- Bugged NPC AI - aggressive chasing and faulty pathing caused by collisions.
+- Feeding does not heal or extend playtime, lifeforce is a numeric score stat.
 
 ## 👨‍💻 Contributors
 - [`@freshlybakedsnep`](https://github.com/freshlybakedsnep) (formerly `G4l3S`): NPC behavior and states, hostile NPC, player movement and camera, title screen and replay, some assets
